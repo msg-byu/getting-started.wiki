@@ -1,6 +1,6 @@
 # How to read code "out loud"
-`[ ]` "brackets" . 
-`{ }` "braces"
+`[ ]` "brackets"  
+`{ }` "braces"  
 `( )` "parens" or "parentheses"
 `==` "equal"
 `=` "gets" 
