@@ -14,12 +14,16 @@ Speak operators as they are defined in python
 `lst[3:5] = ...` "list slice 3 to 5 gets ..."  
 `lst[5::] = ...` "list slice 3 to 5 gets ..."  
 
-## Accessing dictionaries
+## Accessing dictionaries and declaring dictionaries
 `v["calc"]` "v getitem quote calc end quote"
+`v = {}` "v gets empty dict"
 
 ## Indentation level
 "indent" to increase indentation level
 "outdent" to decrease indentation level
 "full outdent" go to beginning of line
+
+## list comprehenssions
+`l = [x,y for x,y in a.items()]` "list comprehension of ...."
 
 
