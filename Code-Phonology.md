@@ -14,10 +14,10 @@ Speak operators as they are defined in python
 `lst[3:5] = ...` "list slice 3 to 5 gets ..."  
 `lst[5::] = ...` "list slice 3 to 5 gets ..."  
 
-# Accessing entries in dictionary
+##Accessing dictionaries
 `v["calc"]` "v getitem quote calc end quote"
 
-# Indentation level
+## Indentation level
 "indent" to increase indentation level
 "outdent" to decrease indentation level
 "full outdent" go to beginning of line
