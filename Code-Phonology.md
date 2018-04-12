@@ -14,7 +14,7 @@ Speak operators as they are defined in python
 `lst[3:5] = ...` "list slice 3 to 5 gets ..."  
 `lst[5::] = ...` "list slice 3 to 5 gets ..."  
 
-##Accessing dictionaries
+## Accessing dictionaries
 `v["calc"]` "v getitem quote calc end quote"
 
 ## Indentation level
